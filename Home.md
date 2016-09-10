@@ -4,7 +4,7 @@
 > ##  Часть на русском языке [Steam](http://steamcommunity.com/groups/symbiants#announcements/detail/823418975648280408)
 
 Disabled Services
-* windows update
+* windows update (+appStore updates)
 * windows notifications (+ diagnostic tracking, telemetry, appcompatibility)
 * windows defender (with local override you can switch off defender as usual and it will save off state)
 * windows search (indexing, + .net.clr_optimization +cortana)
