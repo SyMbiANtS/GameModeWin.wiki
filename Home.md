@@ -1,4 +1,4 @@
-## Welcome to the GameModeWin wiki!
+## Welcome to the GameMode for Win X wiki!
 
 > ##  Big post about what is happening here [steam](http://steamcommunity.com/sharedfiles/filedetails/?id=476760198)
 > ##  Часть на русском языке [Steam](http://steamcommunity.com/groups/symbiants#announcements/detail/823418975648280408)
