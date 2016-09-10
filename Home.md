@@ -12,3 +12,5 @@ Disabled Services
 * superfetch
 * runtime broker
 * and some tcp/udp network parameters tweak
+
+you can change it all manually using gpedit.msc and services.msc
