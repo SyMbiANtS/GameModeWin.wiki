@@ -6,9 +6,9 @@ a big post about what is happening here on [steam](http://steamcommunity.com/sha
 
 Disabled Services
 * windows update
-* windows notifications
+* windows notifications (+ diagnostic tracking, telemetry)
 * windows defender (with local override you can switch off defender as usual and it will save off state)
-* windows search (indexing)
+* windows search (indexing, + .net.clr_optimization))
 * superfetch
 * runtime broker
 * and some tcp/udp network parameters tweak
