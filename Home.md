@@ -5,9 +5,9 @@
 
 Disabled Services
 * windows update
-* windows notifications (+ diagnostic tracking, telemetry)
+* windows notifications (+ diagnostic tracking, telemetry, appcompatibility)
 * windows defender (with local override you can switch off defender as usual and it will save off state)
-* windows search (indexing, + .net.clr_optimization)
+* windows search (indexing, + .net.clr_optimization +cortana)
 * superfetch
 * runtime broker
 * and some tcp/udp network parameters tweak
