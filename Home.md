@@ -12,5 +12,5 @@ Disabled Services
 * runtime broker
 * and some tcp/udp network parameters tweak
 
-> ### you can change it all manually using gpedit.msc and services.msc or regedit
+> ### you can change it all manually using gpedit.msc + services.msc or regedit
 > #### I've just made the process handy
