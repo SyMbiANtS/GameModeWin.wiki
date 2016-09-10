@@ -4,6 +4,7 @@ a big post about what is happening here on [steam](http://steamcommunity.com/sha
 
 Часть на русском языке [Steam](http://steamcommunity.com/groups/symbiants#announcements/detail/823418975648280408)
 
+Disabled Services
 * windows update
 * windows notifications
 * windows defender (with local override you can switch off defender as usual and it will save off state)
