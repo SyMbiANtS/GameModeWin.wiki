@@ -1,7 +1,7 @@
-Welcome to the GameModeWIn wiki!
+## Welcome to the GameModeWin wiki!
 
-a big post about what is happening here on [steam](http://steamcommunity.com/sharedfiles/filedetails/?id=476760198)
-Часть на русском языке [Steam](http://steamcommunity.com/groups/symbiants#announcements/detail/823418975648280408)
+> ##  Big post about what is happening here [steam](http://steamcommunity.com/sharedfiles/filedetails/?id=476760198)
+> ##  Часть на русском языке [Steam](http://steamcommunity.com/groups/symbiants#announcements/detail/823418975648280408)
 
 Disabled Services
 * windows update
@@ -12,5 +12,5 @@ Disabled Services
 * runtime broker
 * and some tcp/udp network parameters tweak
 
-you can change it all manually using gpedit.msc and services.msc + maybe regedit
-I've just made the process handy
+> ### you can change it all manually using gpedit.msc and services.msc + maybe regedit
+> #### I've just made the process handy
