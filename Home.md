@@ -14,5 +14,4 @@ Disabled Services
 * and some tcp/udp network parameters tweak
 
 you can change it all manually using gpedit.msc and services.msc + maybe regedit
-
-I just made the process handy
+I've just made the process handy
