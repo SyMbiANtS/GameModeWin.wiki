@@ -14,3 +14,6 @@ Disabled Services
 
 > ### you can change it all using gpedit.msc + services.msc or regedit
 > #### I've just made the process handy
+
+#### Why not just .reg file?
+#### .reg file cannot delete values
