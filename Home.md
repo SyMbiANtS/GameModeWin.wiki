@@ -1,5 +1,7 @@
 ## Welcome to the GameMode for Win X wiki!
 
+# written in c#, use vs2015 or [find how](http://stackoverflow.com/questions/18286855/how-can-i-compile-and-run-c-sharp-program-without-using-visual-studio) to [build it](http://stackoverflow.com/questions/32070490/how-to-build-net-4-6-framework-app-without-visual-studio-installed) without visual studio
+
 > ##  Big post about what is happening here [steam](http://steamcommunity.com/sharedfiles/filedetails/?id=476760198)
 > ##  Часть на русском языке [Steam](http://steamcommunity.com/groups/symbiants#announcements/detail/823418975648280408)
 
