@@ -19,4 +19,4 @@ Disabled Services
 
 #### Why not just .reg file?  - .reg file cannot delete values and subtrees, you can choose options
 
-> it is tested and published in [softpedia](http://www.softpedia.com/get/Tweak/System-Tweak/GameMode-Windows-10.shtml)
+> ## it is tested and published in [softpedia](http://www.softpedia.com/get/Tweak/System-Tweak/GameMode-Windows-10.shtml)
